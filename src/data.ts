@@ -14,7 +14,7 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    "Sou estudante de Engenharia da Computação (5º semestre) na UFMS e desenvolvedor full stack. Trabalho principalmente com TypeScript, React e Node.js, e também com Python, Java, C e C#.",
+    "Sou estudante de Engenharia da Computação (6º semestre) na UFMS e desenvolvedor full stack. Trabalho principalmente com TypeScript, React e Node.js, e também com Python, Java, C e C#.",
     "Tenho base sólida em estruturas de dados, programação orientada a objetos, bancos de dados e arquitetura de computadores. O que me motiva não é só fazer funcionar, mas entender por que funciona — do datapath de um processador à arquitetura de um sistema.",
     "Atualmente busco oportunidades de estágio como desenvolvedor full stack, onde possa contribuir, aprender com um time e transformar fundamento técnico em entrega.",
   ],
